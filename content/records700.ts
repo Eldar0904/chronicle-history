@@ -16,8 +16,8 @@ import type {Episode} from './types';
  * the switch, and the languages of the Aphrodito letters. The adviser role,
  * budget units and outcomes are fictional.
  *
- * Artwork: placeholder. This reuses the Cairo scene; it does not depict
- * Damascus or Fustat. Replace `art` when artwork exists.
+ * Artwork: none yet. The app shows the period's decorative pattern tile.
+ * Add `art` when artwork of this place exists.
  */
 export const records700: Episode = {
   id: 'damascus-records-700',
@@ -25,7 +25,6 @@ export const records700: Episode = {
   chapter: 'THE LANGUAGE OF RULE',
   cardTitle: 'The language of the records · c. 700 CE',
   cardBody: 'The empire’s accounts are kept in Greek and Persian. Should government speak Arabic, and what happens to the clerks? Draft case.',
-  art: require('../assets/cairo.png'),
   hero: {
     title: 'Old registers.\nA new language.\nYour counsel.',
     body: 'Help decide which language an empire should keep its records in.',
@@ -44,7 +43,7 @@ export const records700: Episode = {
   intro: {
     heading: 'Counsel for a caliph.',
     body: 'Imagine serving as a junior adviser in ʿAbd al-Malik’s government in Damascus. The empire’s tax registers are kept as earlier empires kept them: in Greek in Syria and Egypt, in Persian in Iraq and the east. Weigh the reasons, divide a limited budget and make a recommendation.',
-    note: 'Your role, dialogue, budgets and consequences are fictional teaching devices. The reform itself is drawn from sources. The artwork is a placeholder and does not show Damascus. No timer.',
+    note: 'Your role, dialogue, budgets and consequences are fictional teaching devices. The reform itself is drawn from sources. There is no artwork yet. No timer.',
     cta: 'Enter the story',
   },
 
@@ -125,7 +124,7 @@ export const records700: Episode = {
       {place: 'The streets', title: 'Writing one language, speaking another', body: 'Arabic became the language of written business in Fustat, but people in the city were still speaking Coptic in the 8th century.'},
       {place: 'The governor’s office', title: 'Letters that survived', body: 'Qurra ibn Sharīk governed Egypt from 709 to 715. His letters to the official in charge of the town of Aphrodito survive on papyrus, part of the richest collection of administrative papyri from this period.'},
     ],
-    exploreNote: 'Placeholder artwork from the Cairo episode. These are story locations, not a picture or map of Fustat.',
+    exploreNote: 'These are story locations, not a map of Fustat. The patterned background is decorative, not a historical design.',
   },
 
   sources: [
@@ -135,5 +134,5 @@ export const records700: Episode = {
     {name: 'Wikipedia: Fustat', url: 'https://en.wikipedia.org/wiki/Fustat'},
     {name: 'Wikipedia: Qurra ibn Sharīk', url: 'https://en.wikipedia.org/wiki/Qurra_ibn_Sharik_al-Absi'},
   ],
-  evidenceNote: 'Draft case. The reform and its broad effects are sourced. Exact years for each province, and the names of the secretaries said to have carried it out, were left out because the readable sources disagree or do not give them. Your role and consequences are imagined. The artwork is a placeholder from the Cairo episode. Papyrological sources and specialist review remain future work.',
+  evidenceNote: 'Draft case. The reform and its broad effects are sourced. Exact years for each province, and the names of the secretaries said to have carried it out, were left out because the readable sources disagree or do not give them. Your role and consequences are imagined. There is no artwork yet. The patterned background is decorative. Papyrological sources and specialist review remain future work.',
 };

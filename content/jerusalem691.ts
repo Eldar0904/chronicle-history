@@ -12,8 +12,8 @@ import type {Episode} from './types';
  * The al-Maʾmūn name swap comes from Wikipedia. The adviser role, budget
  * units and outcomes are fictional.
  *
- * Artwork: placeholder. This reuses the Cairo scene; it does not depict
- * Jerusalem. Replace `art` when Jerusalem artwork exists.
+ * Artwork: none yet. The app shows the period's decorative pattern tile.
+ * Add `art` when artwork of this place exists.
  */
 export const jerusalem691: Episode = {
   id: 'jerusalem-691',
@@ -21,7 +21,6 @@ export const jerusalem691: Episode = {
   chapter: 'THE DOME OF THE ROCK',
   cardTitle: 'The Dome of the Rock · 691 CE',
   cardBody: 'A caliph builds in a city of churches. What should the building say, and to whom? Draft case.',
-  art: require('../assets/cairo.png'),
   hero: {
     title: 'A city of churches.\nA new monument.\nYour counsel.',
     body: 'Help decide what the first great Islamic building in Jerusalem should say.',
@@ -40,7 +39,7 @@ export const jerusalem691: Episode = {
   intro: {
     heading: 'Counsel for a caliph.',
     body: 'Imagine serving as a junior adviser to the Umayyad caliph ʿAbd al-Malik. After years of civil war, he plans a monument on the great raised platform in Jerusalem, a city already filled with splendid churches. Weigh the reasons, divide a limited budget and make a recommendation.',
-    note: 'Your role, dialogue, budgets and consequences are fictional teaching devices. The setting and the building are drawn from sources. The artwork is a placeholder and does not show Jerusalem. No timer.',
+    note: 'Your role, dialogue, budgets and consequences are fictional teaching devices. The setting and the building are drawn from sources. There is no artwork yet. No timer.',
     cta: 'Enter the story',
   },
 
@@ -121,7 +120,7 @@ export const jerusalem691: Episode = {
       {place: 'The Church of the Holy Sepulchre', title: 'A Christian city', body: 'After the emperor Constantine became a Christian, the Church of the Holy Sepulchre was built over the place Christians hold to be Jesus’ tomb. When the caliph ʿUmar took Jerusalem in 638, it was full of churches, monasteries and hostels for pilgrims.'},
       {place: 'The inscription band', title: 'A name changed, a date kept', body: 'About 130 years later, the Abbasid caliph al-Maʾmūn had ʿAbd al-Malik’s name in the founding inscription replaced with his own. The date of AH 72 was left as it was, which shows who really built it.'},
     ],
-    exploreNote: 'Placeholder artwork from the Cairo episode. These are story locations, not a picture or map of Jerusalem.',
+    exploreNote: 'These are story locations, not a map of Jerusalem. The patterned background is decorative, not a historical design.',
   },
 
   sources: [
@@ -129,5 +128,5 @@ export const jerusalem691: Episode = {
     {name: 'Encyclopaedia Britannica: Umayyad dynasty', url: 'https://www.britannica.com/topic/Umayyad-dynasty-Islamic-history'},
     {name: 'Wikipedia: Dome of the Rock', url: 'https://en.wikipedia.org/wiki/Dome_of_the_Rock'},
   ],
-  evidenceNote: 'Draft case. Dates and broad context are sourced. Your role and consequences are imagined. The artwork is a placeholder from the Cairo episode and does not depict Jerusalem. Specialist review and reading of the inscriptions themselves remain future work.',
+  evidenceNote: 'Draft case. Dates and broad context are sourced. Your role and consequences are imagined. There is no artwork yet. The patterned background is decorative. Specialist review and reading of the inscriptions themselves remain future work.',
 };

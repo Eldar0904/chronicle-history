@@ -15,8 +15,8 @@ import type {Episode} from './types';
  * Deliberately left out: the disputed story that the Byzantine emperor sent
  * craftsmen. The adviser role, budget units and outcomes are fictional.
  *
- * Artwork: placeholder. This reuses the Cairo scene; it does not depict
- * Damascus. Replace `art` when Damascus artwork exists.
+ * Artwork: none yet. The app shows the period's decorative pattern tile.
+ * Add `art` when artwork of this place exists.
  */
 export const damascus706: Episode = {
   id: 'damascus-mosque-706',
@@ -24,7 +24,6 @@ export const damascus706: Episode = {
   chapter: 'THE GREAT MOSQUE',
   cardTitle: 'The Great Mosque · 706 CE',
   cardBody: 'A new caliph wants a mosque worthy of his capital, on a site Christians still use. Draft case.',
-  art: require('../assets/cairo.png'),
   hero: {
     title: 'A shared site.\nA caliph’s ambition.\nYour counsel.',
     body: 'Help decide how the capital’s great mosque should be built, and at whose cost.',
@@ -43,7 +42,7 @@ export const damascus706: Episode = {
   intro: {
     heading: 'Counsel for a caliph.',
     body: 'Imagine serving as a junior adviser to al-Walīd I, who became caliph in 705. In the heart of Damascus, an old Roman temple enclosure holds a church of St John the Baptist, and Muslims pray in one part of the same enclosure. Weigh the reasons, divide a limited budget and make a recommendation.',
-    note: 'Your role, dialogue, budgets and consequences are fictional teaching devices. The site and the building are drawn from sources. The artwork is a placeholder and does not show Damascus. No timer.',
+    note: 'Your role, dialogue, budgets and consequences are fictional teaching devices. The site and the building are drawn from sources. There is no artwork yet. No timer.',
     cta: 'Enter the story',
   },
 
@@ -124,7 +123,7 @@ export const damascus706: Episode = {
       {place: 'The prayer hall', title: 'A shrine for two faiths', body: 'Inside the mosque is a shrine said to hold the head of John the Baptist, called Yaḥyā in Arabic. It is honoured by Muslims and by some Christians, a tradition that began before the mosque was built.'},
       {place: 'The courtyard', title: 'Paradise on the walls', body: 'The walls were once covered with mosaics of an imagined landscape of trees, rivers and buildings, with no people or animals. Timur’s army damaged the mosque in 1401 and a fire struck it in 1893, so only fragments survive.'},
     ],
-    exploreNote: 'Placeholder artwork from the Cairo episode. These are story locations, not a picture or map of Damascus.',
+    exploreNote: 'These are story locations, not a map of Damascus. The patterned background is decorative, not a historical design.',
   },
 
   sources: [
@@ -133,5 +132,5 @@ export const damascus706: Episode = {
     {name: 'Wikipedia: Umayyad Mosque', url: 'https://en.wikipedia.org/wiki/Umayyad_Mosque'},
     {name: 'Wikipedia: Straight Street', url: 'https://en.wikipedia.org/wiki/Straight_Street'},
   ],
-  evidenceNote: 'Draft case. Dates, the site’s history and the building are sourced. The compensation and the cost come from accounts written long afterwards. Your role and consequences are imagined. The artwork is a placeholder from the Cairo episode and does not depict Damascus. Specialist review remains future work.',
+  evidenceNote: 'Draft case. Dates, the site’s history and the building are sourced. The compensation and the cost come from accounts written long afterwards. Your role and consequences are imagined. There is no artwork yet. The patterned background is decorative. Specialist review remains future work.',
 };

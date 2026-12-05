@@ -1,6 +1,6 @@
 # Chronicle for iPhone
 
-React Native / Expo app with bundled Cairo artwork, Journey / Explore / Journal tabs, six-stage decision episode, budget allocation, quiz feedback, historical debrief, three city stories and local saved progress. No accounts, tracking, external API keys or signup backend are required. Only reading-source links need internet access.
+React Native / Expo app with per-period colour and pattern tiles, bundled Cairo artwork, Journey / Explore / Journal tabs, six-stage decision episode, budget allocation, quiz feedback, historical debrief, three city stories and local saved progress. No accounts, tracking, external API keys or signup backend are required. Only reading-source links need internet access.
 
 ## Run on a physical iPhone
 
@@ -22,7 +22,7 @@ This is an app source project, not a signed IPA or App Store submission. `npx ex
 
 All episode text, numbers and sources live in `content/`, not in `App.tsx`. `content/types.ts` describes the format, and each episode has its own file, such as `content/cairo969.ts`. On the Journey tab, players first choose a period (an empire), then one of its cases. The periods are listed in `content/index.ts` as `empires`, in historical order; each case is numbered within its own period only. To write a new case, copy an episode file, edit the text, and add it to its period's `episodes` list. A period with no episodes shows as "coming soon". Each case keeps its own saved progress. Every case uses the same seven screens: intro, perspectives, budget, recommendation, imagined outcome, history quiz and debrief.
 
-Current periods: Umayyad (four draft cases: Dome of the Rock 691, the coinage reform 696–699, Arabic for government records c. 700, and the Great Mosque of Damascus 706), Abbasid (Baghdad 762, draft), Fatimid (Cairo 969). Seljuk, Ayyubid, Mamluk and Ottoman are listed as coming soon. The draft cases reuse the Cairo artwork as a labelled placeholder.
+Current periods: Umayyad (four draft cases: Dome of the Rock 691, the coinage reform 696–699, Arabic for government records c. 700, and the Great Mosque of Damascus 706), Abbasid (Baghdad 762, draft), Fatimid (Cairo 969). Seljuk, Ayyubid, Mamluk and Ottoman are listed as coming soon. Each period has a palette and a decorative geometric pattern (`palette` in `content/index.ts`). A case without its own artwork shows its period's patterned tile; only Cairo has artwork so far. Add `art` to a case file when real artwork of that place exists.
 
 ## Content limits
 

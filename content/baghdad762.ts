@@ -13,8 +13,8 @@ import type {Episode} from './types';
  * names, a construction end date, workforce numbers, and the story that
  * the markets were moved out of the Round City for security.
  *
- * Artwork: placeholder. This reuses the Cairo scene; it does not depict
- * Baghdad. Replace `art` when Baghdad artwork exists.
+ * Artwork: none yet. The app shows the period's decorative pattern tile.
+ * Add `art` when artwork of this place exists.
  */
 export const baghdad762: Episode = {
   id: 'baghdad-762',
@@ -22,7 +22,6 @@ export const baghdad762: Episode = {
   chapter: 'THE ROUND CITY',
   cardTitle: 'The Round City · 762 CE',
   cardBody: 'A new capital, documented motives and a city that outgrew its walls. Draft episode.',
-  art: require('../assets/cairo.png'),
   hero: {
     title: 'A new dynasty.\nA new capital.\nYour counsel.',
     body: 'Help shape a city meant to show that a dynasty had come to stay.',
@@ -41,7 +40,7 @@ export const baghdad762: Episode = {
   intro: {
     heading: 'Counsel for a caliph.',
     body: 'Imagine serving as a junior adviser to the Abbasid caliph al-Manṣūr as he plans a new capital on the Tigris. Weigh the reasons, divide a limited budget and make a recommendation.',
-    note: 'Your role, dialogue, budgets and consequences are fictional teaching devices. The caliph’s motives are drawn from sources. The artwork is a placeholder and does not show Baghdad. No timer.',
+    note: 'Your role, dialogue, budgets and consequences are fictional teaching devices. The caliph’s motives are drawn from sources. There is no artwork yet. No timer.',
     cta: 'Enter the story',
   },
 
@@ -122,7 +121,7 @@ export const baghdad762: Episode = {
       {place: 'Outside the southern gate', title: 'The merchants’ quarter', body: 'The Round City had little room to spare. Merchants built markets and houses around its southern gate, and the district of al-Karkh grew up there, outside the walls.'},
       {place: 'The centre of the circle', title: 'Palace and mosque', body: 'At the heart of the Round City stood the caliph’s palace and the first great mosque. Written accounts describe a palace with a vaulted hall and a domed chamber behind it. Nothing of either survives, so we rely on those texts.'},
     ],
-    exploreNote: 'Placeholder artwork from the Cairo episode. These are story locations, not a picture or map of Baghdad.',
+    exploreNote: 'These are story locations, not a map of Baghdad. The patterned background is decorative, not a historical design.',
   },
 
   sources: [
@@ -130,5 +129,5 @@ export const baghdad762: Episode = {
     {name: 'Encyclopaedia Britannica: al-Manṣūr', url: 'https://www.britannica.com/biography/al-Mansur-Abbasid-caliph'},
     {name: 'Encyclopaedia Iranica: Baghdad before the Mongol invasion', url: 'https://www.iranicaonline.org/articles/baghdad/baghdad-iranian-connection-i-pr-mongol/'},
   ],
-  evidenceNote: 'Draft episode. Dates and broad context are sourced. Your role and consequences are imagined. The artwork is a placeholder from the Cairo episode and does not depict Baghdad. Arabic primary sources, such as the early chronicles, and specialist review remain future work.',
+  evidenceNote: 'Draft episode. Dates and broad context are sourced. Your role and consequences are imagined. There is no artwork yet. The patterned background is decorative. Arabic primary sources, such as the early chronicles, and specialist review remain future work.',
 };

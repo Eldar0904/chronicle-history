@@ -40,7 +40,8 @@ export type Episode = {
   /** Title of the case card on the Journey tab, e.g. "The founding · 969 CE". */
   cardTitle: string;
   cardBody: string;
-  art: ImageSourcePropType;
+  /** Scene artwork. Leave out until real artwork of this place exists: the app shows the period's pattern tile instead. */
+  art?: ImageSourcePropType;
   hero: {title: string; body: string};
 
   /** One title per screen (7 entries) shown over the scene artwork. */
@@ -122,6 +123,27 @@ export type Empire = {
   years: string;
   /** One or two sentences shown when the period is open. Empty for "coming soon". */
   blurb: string;
+  /** Colours and pattern for the period's tile and for the app while one of its cases is selected. */
+  palette: Palette;
   /** Playable cases, in historical order. Empty for "coming soon". */
   episodes: Episode[];
+};
+
+/**
+ * A period's look. The colours are inspired by the period's art and are a
+ * design choice, not a historical claim. All values are 6-digit hex.
+ */
+export type Palette = {
+  /** Tile background. */
+  tile: string;
+  /** Text on the tile. */
+  ink: string;
+  /** Pattern lines and kickers on the tile. */
+  accent: string;
+  /** Buttons, selection and progress on the light page. */
+  strong: string;
+  /** Text on `strong`. */
+  onStrong: string;
+  /** Decorative lattice drawn on the tile. */
+  pattern: 'star' | 'diamond' | 'ring';
 };

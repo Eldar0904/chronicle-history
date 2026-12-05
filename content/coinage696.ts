@@ -15,8 +15,8 @@ import type {Episode} from './types';
  * and 699" and never orders them. The adviser role, budget units and
  * outcomes are fictional.
  *
- * Artwork: placeholder. This reuses the Cairo scene; it does not depict
- * Damascus or its coins. Replace `art` when artwork exists.
+ * Artwork: none yet. The app shows the period's decorative pattern tile.
+ * Add `art` when artwork of this place exists.
  */
 export const coinage696: Episode = {
   id: 'damascus-coinage-696',
@@ -24,7 +24,6 @@ export const coinage696: Episode = {
   chapter: 'THE NEW COINAGE',
   cardTitle: 'Coins without pictures · 696–699 CE',
   cardBody: 'An empire still pays with its rivals’ coins. Should money carry pictures, a portrait or only words? Draft case.',
-  art: require('../assets/cairo.png'),
   hero: {
     title: 'Borrowed coins.\nA new message.\nYour counsel.',
     body: 'Help decide what an empire’s money should say to everyone who holds it.',
@@ -43,7 +42,7 @@ export const coinage696: Episode = {
   intro: {
     heading: 'Counsel for a caliph.',
     body: 'Imagine serving as a junior adviser to the caliph ʿAbd al-Malik in Damascus. Sixty years after the conquests, his empire still pays with coins copied from the Byzantine and Persian empires. Weigh the reasons, divide a limited budget and make a recommendation.',
-    note: 'Your role, dialogue, budgets and consequences are fictional teaching devices. The coins and their designs are drawn from sources. The artwork is a placeholder and does not show Damascus. No timer.',
+    note: 'Your role, dialogue, budgets and consequences are fictional teaching devices. The coins and their designs are drawn from sources. There is no artwork yet. No timer.',
     cta: 'Enter the story',
   },
 
@@ -124,7 +123,7 @@ export const coinage696: Episode = {
       {place: 'The mint', title: 'Fourteen mints, one design', body: 'In AH 79 (698 CE), the new silver dirham was struck at fourteen mints. Each dirham names where and in which year it was made, so historians can map the empire’s mints from its coins.'},
       {place: 'The road north', title: 'Far from Damascus', body: 'In later centuries, huge numbers of silver dirhams reached eastern and northern Europe. Many came to Scandinavia through the fur trade, still carrying their Arabic inscriptions.'},
     ],
-    exploreNote: 'Placeholder artwork from the Cairo episode. These are story locations, not a picture or map of Damascus.',
+    exploreNote: 'These are story locations, not a map of Damascus. The patterned background is decorative, not a historical design.',
   },
 
   sources: [
@@ -133,5 +132,5 @@ export const coinage696: Episode = {
     {name: 'Wikipedia: Gold dinar', url: 'https://en.wikipedia.org/wiki/Gold_dinar'},
     {name: 'Wikipedia: ʿAbd al-Malik ibn Marwān', url: 'https://en.wikipedia.org/wiki/Abd_al-Malik_ibn_Marwan'},
   ],
-  evidenceNote: 'Draft case. The coin designs, weights and inscriptions are sourced. Sources disagree on whether the gold or the silver was reformed first, so the case does not say. Your role and consequences are imagined. The artwork is a placeholder from the Cairo episode. A numismatist’s review remains future work.',
+  evidenceNote: 'Draft case. The coin designs, weights and inscriptions are sourced. Sources disagree on whether the gold or the silver was reformed first, so the case does not say. Your role and consequences are imagined. There is no artwork yet. The patterned background is decorative. A numismatist’s review remains future work.',
 };
