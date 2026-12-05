@@ -18,6 +18,10 @@ This is an app source project, not a signed IPA or App Store submission. `npx ex
 
 `npx tsc --noEmit` checks TypeScript. `npx expo export --platform ios` checks iOS asset bundling. Actual iPhone/simulator appearance, accessibility, persistence and gestures still require device testing.
 
+## Episode content
+
+All episode text, numbers and sources live in `content/`, not in `App.tsx`. `content/types.ts` describes the format, and `content/cairo969.ts` is the Cairo episode. To write a new episode, copy `cairo969.ts`, edit the text, and add it to `content/index.ts`. Every episode uses the same seven screens: intro, perspectives, budget, recommendation, imagined outcome, history quiz and debrief.
+
 ## Content limits
 
 Uses the existing generated concept artwork with cross-fade scene transitions, rather than full character video. Cairo's dates and broad context cite Egypt's Ministry of Tourism and Antiquities, the Ashmolean Museum and The Metropolitan Museum of Art. Adviser roles, budgets and consequences are fictional. Arabic primary-source research and specialist review remain needed.
