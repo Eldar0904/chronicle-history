@@ -14,9 +14,9 @@ export const episodes: Episode[] = [cairo969, baghdad762];
 export const upcoming: UpcomingEpisode[] = [];
 
 /**
- * The landing page's signup section. Shown at the end of every debrief.
+ * The landing page's signup section (eldar0904.github.io). Shown at the end of every debrief.
  * The query only names where the visit came from (the app and the episode),
  * never anything about the player.
  */
 export const waitlistUrl = (episodeId: string) =>
-  `https://chronicle-step-into-history.kj9qxdz9s7.chatgpt.site/?utm_source=chronicle-app&utm_medium=debrief&utm_campaign=${encodeURIComponent(episodeId)}#early-access`;
+  `https://eldar0904.github.io/?utm_source=chronicle-app&utm_medium=debrief&utm_campaign=${encodeURIComponent(episodeId)}#early-access`;
