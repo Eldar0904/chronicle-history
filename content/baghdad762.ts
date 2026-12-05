@@ -20,7 +20,6 @@ export const baghdad762: Episode = {
   id: 'baghdad-762',
   badge: 'BAGHDAD · 762',
   chapter: 'THE ROUND CITY',
-  chapterLabel: 'THE ROUND CITY · CHAPTER TWO',
   cardTitle: 'The Round City · 762 CE',
   cardBody: 'A new capital, documented motives and a city that outgrew its walls. Draft episode.',
   art: require('../assets/cairo.png'),

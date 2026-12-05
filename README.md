@@ -20,7 +20,9 @@ This is an app source project, not a signed IPA or App Store submission. `npx ex
 
 ## Episode content
 
-All episode text, numbers and sources live in `content/`, not in `App.tsx`. `content/types.ts` describes the format, and `content/cairo969.ts` is the Cairo episode. To write a new episode, copy `cairo969.ts`, edit the text, and add it to the `episodes` list in `content/index.ts`. Players choose an episode on the Journey tab, and each episode keeps its own saved progress. Entries in the `upcoming` list show there as "coming soon" until they are moved into `episodes`. Every episode uses the same seven screens: intro, perspectives, budget, recommendation, imagined outcome, history quiz and debrief.
+All episode text, numbers and sources live in `content/`, not in `App.tsx`. `content/types.ts` describes the format, and each episode has its own file, such as `content/cairo969.ts`. On the Journey tab, players first choose a period (an empire), then one of its cases. The periods are listed in `content/index.ts` as `empires`, in historical order; each case is numbered within its own period only. To write a new case, copy an episode file, edit the text, and add it to its period's `episodes` list. A period with no episodes shows as "coming soon". Each case keeps its own saved progress. Every case uses the same seven screens: intro, perspectives, budget, recommendation, imagined outcome, history quiz and debrief.
+
+Current periods: Umayyad (four draft cases: Dome of the Rock 691, the coinage reform 696–699, Arabic for government records c. 700, and the Great Mosque of Damascus 706), Abbasid (Baghdad 762, draft), Fatimid (Cairo 969). Seljuk, Ayyubid, Mamluk and Ottoman are listed as coming soon. The draft cases reuse the Cairo artwork as a labelled placeholder.
 
 ## Content limits
 

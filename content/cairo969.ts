@@ -9,7 +9,6 @@ export const cairo969: Episode = {
   id: 'cairo-969',
   badge: 'CAIRO · 969',
   chapter: 'THE FOUNDING',
-  chapterLabel: 'THE FOUNDING · CHAPTER ONE',
   cardTitle: 'The founding · 969 CE',
   cardBody: 'Two decisions, different perspectives and a historical reveal.',
   art: require('../assets/cairo.png'),

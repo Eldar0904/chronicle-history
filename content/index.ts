@@ -1,17 +1,51 @@
 import {baghdad762} from './baghdad762';
 import {cairo969} from './cairo969';
-import type {Episode, UpcomingEpisode} from './types';
+import {coinage696} from './coinage696';
+import {damascus706} from './damascus706';
+import {jerusalem691} from './jerusalem691';
+import {records700} from './records700';
+import type {Empire, Episode} from './types';
 
-export type {Episode, Source, UpcomingEpisode} from './types';
-
-/** All playable episodes, in journey order. The first is selected for new players. */
-export const episodes: Episode[] = [cairo969, baghdad762];
+export type {Empire, Episode, Source} from './types';
 
 /**
- * Episodes shown on the Journey tab as "coming soon", after the playable ones.
- * Move an entry into `episodes` once its content file is written.
+ * The periods on the Journey tab, in historical order. Each period's
+ * episodes are its cases, numbered within the period only. A period with
+ * no episodes shows as "coming soon": add an episode file to open it.
  */
-export const upcoming: UpcomingEpisode[] = [];
+export const empires: Empire[] = [
+  {
+    id: 'umayyad',
+    name: 'Umayyad Caliphate',
+    years: '661–750',
+    blurb: 'The first great Muslim dynasty, ruling from Damascus. Under ʿAbd al-Malik and his son al-Walīd, the state took on a new Arabic and Islamic face.',
+    episodes: [jerusalem691, coinage696, records700, damascus706],
+  },
+  {
+    id: 'abbasid',
+    name: 'Abbasid Caliphate',
+    years: '750–1258',
+    blurb: 'The Abbasids overthrew the Umayyads in 750 and moved the centre of power to Iraq, where al-Manṣūr founded Baghdad.',
+    episodes: [baghdad762],
+  },
+  {
+    id: 'fatimid',
+    name: 'Fatimid Caliphate',
+    years: '909–1171',
+    blurb: 'A Shiʿi caliphate that rose in North Africa, took Egypt and founded Cairo in 969.',
+    episodes: [cairo969],
+  },
+  {id: 'seljuk', name: 'Seljuk Empire', years: '1037–1194', blurb: '', episodes: []},
+  {id: 'ayyubid', name: 'Ayyubid Sultanate', years: '1171–1260', blurb: '', episodes: []},
+  {id: 'mamluk', name: 'Mamluk Sultanate', years: '1250–1517', blurb: '', episodes: []},
+  {id: 'ottoman', name: 'Ottoman Empire', years: 'c. 1300–1922', blurb: '', episodes: []},
+];
+
+/** Every playable case. The first is selected for new players. */
+export const episodes: Episode[] = empires.flatMap(m => m.episodes);
+
+/** Players who saved before the episode picker existed were playing this one. */
+export const legacyEpisode: Episode = cairo969;
 
 /**
  * The landing page's signup section (eldar0904.github.io). Shown at the end of every debrief.

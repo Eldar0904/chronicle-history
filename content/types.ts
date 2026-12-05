@@ -37,9 +37,7 @@ export type Episode = {
   badge: string;
   /** Short chapter name used in kickers, e.g. "THE FOUNDING". */
   chapter: string;
-  /** Chapter label on the home hero, e.g. "THE FOUNDING · CHAPTER ONE". */
-  chapterLabel: string;
-  /** Title of the episode card on the Journey tab, e.g. "The founding · 969 CE". */
+  /** Title of the case card on the Journey tab, e.g. "The founding · 969 CE". */
   cardTitle: string;
   cardBody: string;
   art: ImageSourcePropType;
@@ -112,5 +110,18 @@ export type Episode = {
   evidenceNote: string;
 };
 
-/** A not-yet-playable episode listed on the Journey tab. */
-export type UpcomingEpisode = {id: string; cardTitle: string; cardBody: string};
+/**
+ * A period players can choose on the Journey tab. Its episodes are shown as
+ * numbered cases within the period, never as a sequence across periods.
+ * A period with no episodes is listed as "coming soon".
+ */
+export type Empire = {
+  id: string;
+  name: string;
+  /** Shown beside the name, e.g. "661–750". */
+  years: string;
+  /** One or two sentences shown when the period is open. Empty for "coming soon". */
+  blurb: string;
+  /** Playable cases, in historical order. Empty for "coming soon". */
+  episodes: Episode[];
+};
