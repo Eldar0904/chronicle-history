@@ -20,7 +20,7 @@ This is an app source project, not a signed IPA or App Store submission. `npx ex
 
 ## Episode content
 
-All episode text, numbers and sources live in `content/`, not in `App.tsx`. `content/types.ts` describes the format, and `content/cairo969.ts` is the Cairo episode. To write a new episode, copy `cairo969.ts`, edit the text, and add it to `content/index.ts`. Every episode uses the same seven screens: intro, perspectives, budget, recommendation, imagined outcome, history quiz and debrief.
+All episode text, numbers and sources live in `content/`, not in `App.tsx`. `content/types.ts` describes the format, and `content/cairo969.ts` is the Cairo episode. To write a new episode, copy `cairo969.ts`, edit the text, and add it to the `episodes` list in `content/index.ts`. Players choose an episode on the Journey tab, and each episode keeps its own saved progress. Entries in the `upcoming` list show there as "coming soon" until they are moved into `episodes`. Every episode uses the same seven screens: intro, perspectives, budget, recommendation, imagined outcome, history quiz and debrief.
 
 ## Content limits
 

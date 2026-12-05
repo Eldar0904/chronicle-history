@@ -111,3 +111,6 @@ export type Episode = {
   sources: Source[];
   evidenceNote: string;
 };
+
+/** A not-yet-playable episode listed on the Journey tab. */
+export type UpcomingEpisode = {id: string; cardTitle: string; cardBody: string};
