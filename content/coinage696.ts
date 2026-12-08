@@ -20,6 +20,8 @@ import type {Episode} from './types';
  */
 export const coinage696: Episode = {
   id: 'damascus-coinage-696',
+  year: 696,
+  region: 'arabia-levant',
   badge: 'DAMASCUS · 696',
   chapter: 'THE NEW COINAGE',
   cardTitle: 'Coins without pictures · 696–699 CE',

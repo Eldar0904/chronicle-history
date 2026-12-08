@@ -7,6 +7,8 @@ import type {Episode} from './types';
  */
 export const cairo969: Episode = {
   id: 'cairo-969',
+  year: 969,
+  region: 'egypt-maghreb',
   badge: 'CAIRO · 969',
   chapter: 'THE FOUNDING',
   cardTitle: 'The founding · 969 CE',

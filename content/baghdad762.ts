@@ -18,6 +18,8 @@ import type {Episode} from './types';
  */
 export const baghdad762: Episode = {
   id: 'baghdad-762',
+  year: 762,
+  region: 'iraq-iran',
   badge: 'BAGHDAD · 762',
   chapter: 'THE ROUND CITY',
   cardTitle: 'The Round City · 762 CE',

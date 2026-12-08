@@ -20,9 +20,21 @@ This is an app source project, not a signed IPA or App Store submission. `npx ex
 
 ## Episode content
 
-All episode text, numbers and sources live in `content/`, not in `App.tsx`. `content/types.ts` describes the format, and each episode has its own file, such as `content/cairo969.ts`. On the Journey tab, players first choose a period (an empire), then one of its cases. The periods are listed in `content/index.ts` as `empires`, in historical order; each case is numbered within its own period only. To write a new case, copy an episode file, edit the text, and add it to its period's `episodes` list. A period with no episodes shows as "coming soon". Each case keeps its own saved progress. Every case uses the same seven screens: intro, perspectives, budget, recommendation, imagined outcome, history quiz and debrief.
+All episode text, numbers and sources live in `content/`, not in `App.tsx`. `content/types.ts` describes the format, and each episode has its own file, such as `content/cairo969.ts`. Every case uses the same seven screens: intro, perspectives, budget, recommendation, imagined outcome, history quiz and debrief. Each case keeps its own saved progress.
 
-Current periods: Umayyad (four draft cases: Dome of the Rock 691, the coinage reform 696–699, Arabic for government records c. 700, and the Great Mosque of Damascus 706), Abbasid (Baghdad 762, draft), Fatimid (Cairo 969). Seljuk, Ayyubid, Mamluk and Ottoman are listed as coming soon. Each period has a palette and a decorative geometric pattern (`palette` in `content/index.ts`). A case without its own artwork shows its period's patterned tile; only Cairo has artwork so far. Add `art` to a case file when real artwork of that place exists.
+On the Journey tab, players choose in four steps: a **world** (such as the Islamic world), an **era** within it, a **power** (an empire, caliphate, sultanate or other state) and then one of its cases. Regions filter the powers in an era. All of this is listed in `content/index.ts` as `worlds`.
+
+- Each world has its own eras, regions and powers, because periods in different parts of the world do not line up.
+- Each case has a `year` and a `region`. The app lists it under the era its year falls in; nothing is filed by hand.
+- A power appears in every era it overlaps by at least 20 years. Where it has no case in an era, it shows there as "coming soon".
+- A world with no cases shows as "coming soon" and cannot be opened.
+- In development, the app warns in the console if a case's year is outside its power's dates or a region id is unknown.
+
+To write a new case, copy an episode file, edit the text, set `year` and `region`, and add it to its power's `episodes`. To add a power, add an entry with its dates and regions. To open a new world, give it eras, regions and powers.
+
+Current content: the Islamic world, with six eras from the first caliphates (610–750) to reform and the end of empire (1800–1924), eight regions and 24 powers. Playable: Umayyad (four draft cases: Dome of the Rock 691, the coinage reform 696–699, Arabic for government records c. 700, and the Great Mosque of Damascus 706), Abbasid (Baghdad 762, draft) and Fatimid (Cairo 969). Byzantium, Imperial China, Medieval Europe, African kingdoms and the Americas are listed as coming soon. Dates for powers without cases are approximate and still need checking against sources.
+
+Powers can have a palette and a decorative geometric pattern (`palette` in `content/index.ts`); powers without one use their world's neutral palette. A case without its own artwork shows its power's patterned tile; only Cairo has artwork so far. Add `art` to a case file when real artwork of that place exists.
 
 ## Content limits
 

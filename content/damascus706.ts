@@ -20,6 +20,8 @@ import type {Episode} from './types';
  */
 export const damascus706: Episode = {
   id: 'damascus-mosque-706',
+  year: 706,
+  region: 'arabia-levant',
   badge: 'DAMASCUS · 706',
   chapter: 'THE GREAT MOSQUE',
   cardTitle: 'The Great Mosque · 706 CE',

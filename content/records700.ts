@@ -21,6 +21,8 @@ import type {Episode} from './types';
  */
 export const records700: Episode = {
   id: 'damascus-records-700',
+  year: 700,
+  region: 'arabia-levant',
   badge: 'DAMASCUS · c. 700',
   chapter: 'THE LANGUAGE OF RULE',
   cardTitle: 'The language of the records · c. 700 CE',

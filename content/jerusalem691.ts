@@ -17,6 +17,8 @@ import type {Episode} from './types';
  */
 export const jerusalem691: Episode = {
   id: 'jerusalem-691',
+  year: 691,
+  region: 'arabia-levant',
   badge: 'JERUSALEM · 691',
   chapter: 'THE DOME OF THE ROCK',
   cardTitle: 'The Dome of the Rock · 691 CE',

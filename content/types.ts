@@ -33,6 +33,10 @@ export type QuizOption = {text: string; correct?: boolean};
 export type Episode = {
   /** Stable id; also used in the device storage key. */
   id: string;
+  /** Year the case is set in (CE; negative for BCE). Decides which era it is listed under. */
+  year: number;
+  /** Region id from its world's `regions` list, e.g. 'egypt-maghreb'. */
+  region: string;
   /** Header badge, e.g. "CAIRO · 969". */
   badge: string;
   /** Short chapter name used in kickers, e.g. "THE FOUNDING". */
@@ -112,25 +116,64 @@ export type Episode = {
 };
 
 /**
- * A period players can choose on the Journey tab. Its episodes are shown as
- * numbered cases within the period, never as a sequence across periods.
- * A period with no episodes is listed as "coming soon".
+ * A world players choose first, such as "The Islamic world". Each world has
+ * its own eras, regions and powers: worlds do not share one timeline, because
+ * periods in one part of the world do not line up with another's.
+ * A world with no playable cases is listed as "coming soon".
  */
-export type Empire = {
+export type World = {
   id: string;
   name: string;
-  /** Shown beside the name, e.g. "661–750". */
-  years: string;
-  /** One or two sentences shown when the period is open. Empty for "coming soon". */
+  /** One or two sentences shown when the world is open. */
   blurb: string;
-  /** Colours and pattern for the period's tile and for the app while one of its cases is selected. */
+  /** Broad date ranges, in order. Each case is listed under the era its year falls in. */
+  eras: Era[];
+  /** Areas players can filter powers by. */
+  regions: Region[];
+  /** Empires, caliphates, sultanates and other states, in order of their start year. */
+  powers: Power[];
+  /** Look for powers that have no palette of their own yet. */
   palette: Palette;
-  /** Playable cases, in historical order. Empty for "coming soon". */
+};
+
+/** A broad date range within a world. Historians draw these lines differently: they are a way to browse, not a claim. */
+export type Era = {
+  id: string;
+  name: string;
+  /** Start and end years (CE; negative for BCE). A case belongs to the era with start ≤ year < end. */
+  start: number;
+  end: number;
+  blurb: string;
+};
+
+export type Region = {id: string; name: string};
+
+/**
+ * A power players can choose within an era: an empire, caliphate, sultanate
+ * or other state. It is shown in every era it overlaps by at least 20 years.
+ * Its episodes are its cases, numbered within the power only.
+ * A power with no cases in an era shows there as "coming soon".
+ */
+export type Power = {
+  id: string;
+  name: string;
+  /** Numeric range used to place the power in eras (CE; negative for BCE). */
+  start: number;
+  end: number;
+  /** Shown beside the name, e.g. "c. 1300–1922". */
+  years: string;
+  /** Region ids from its world's `regions` list. */
+  regions: string[];
+  /** One or two sentences shown when the power is open. Empty for "coming soon". */
+  blurb: string;
+  /** Colours and pattern for its tile and for the app while one of its cases is selected. Falls back to the world's palette. */
+  palette?: Palette;
+  /** Playable cases, in historical order. */
   episodes: Episode[];
 };
 
 /**
- * A period's look. The colours are inspired by the period's art and are a
+ * A power's look. The colours are inspired by the period's art and are a
  * design choice, not a historical claim. All values are 6-digit hex.
  */
 export type Palette = {
