@@ -18,8 +18,10 @@ export type {Episode, Era, Palette, Power, Region, Source, World} from './types'
  * as "coming soon" in every era it overlaps until it has a case there. To add
  * a world, give it eras, regions and powers of its own.
  *
- * Dates for powers without cases are approximate and still need checking
- * against sources; era boundaries are a way to browse, not a historical claim.
+ * Each power's `years` label follows Encyclopaedia Britannica (checked
+ * December 2026); where Britannica gives only centuries, the label does too,
+ * and `start`/`end` are approximate years used only to place the power in
+ * eras. Era boundaries are a way to browse, not a historical claim.
  * Palette colours are inspired by each period's art: a design choice, not a historical claim.
  */
 
@@ -80,24 +82,24 @@ const islamic: World = {
       palette: {tile: '#eef3ec', ink: '#174a3c', accent: '#2f7a62', strong: '#174a3c', onStrong: '#eef3ec', pattern: 'ring'},
       episodes: [cairo969],
     },
-    {id: 'buyid', name: 'Buyid dynasty', start: 934, end: 1062, years: '934–1062', regions: ['iraq-iran'], blurb: '', episodes: []},
-    {id: 'seljuk', name: 'Seljuk Empire', start: 1037, end: 1194, years: '1037–1194', regions: ['iraq-iran', 'central-asia', 'arabia-levant'], blurb: '', palette: {tile: '#1f6f74', ink: '#f4ead6', accent: '#8fd3cf', strong: '#1f6f74', onStrong: '#f4ead6', pattern: 'star'}, episodes: []},
-    {id: 'almoravid', name: 'Almoravid dynasty', start: 1040, end: 1147, years: 'c. 1040–1147', regions: ['egypt-maghreb', 'andalus'], blurb: '', episodes: []},
-    {id: 'almohad', name: 'Almohad Caliphate', start: 1121, end: 1269, years: 'c. 1121–1269', regions: ['egypt-maghreb', 'andalus'], blurb: '', episodes: []},
-    {id: 'ghurid', name: 'Ghurid dynasty', start: 1148, end: 1215, years: 'c. 1148–1215', regions: ['central-asia', 'south-asia'], blurb: '', episodes: []},
-    {id: 'ayyubid', name: 'Ayyubid Sultanate', start: 1171, end: 1260, years: '1171–1260', regions: ['egypt-maghreb', 'arabia-levant'], blurb: '', palette: {tile: '#c99a45', ink: '#2b1d0e', accent: '#7a5520', strong: '#7a5520', onStrong: '#fbf3e4', pattern: 'diamond'}, episodes: []},
-    {id: 'delhi', name: 'Delhi Sultanate', start: 1206, end: 1526, years: '1206–1526', regions: ['south-asia'], blurb: '', episodes: []},
-    {id: 'nasrid', name: 'Nasrid Granada', start: 1232, end: 1492, years: '1232–1492', regions: ['andalus'], blurb: '', episodes: []},
-    {id: 'mali', name: 'Mali Empire', start: 1235, end: 1600, years: 'c. 1235–1600', regions: ['west-africa'], blurb: '', episodes: []},
+    {id: 'buyid', name: 'Buyid dynasty', start: 945, end: 1055, years: '945–1055', regions: ['iraq-iran'], blurb: '', episodes: []},
+    {id: 'seljuk', name: 'Seljuk Empire', start: 1037, end: 1194, years: '11th–12th century', regions: ['iraq-iran', 'central-asia', 'arabia-levant'], blurb: '', palette: {tile: '#1f6f74', ink: '#f4ead6', accent: '#8fd3cf', strong: '#1f6f74', onStrong: '#f4ead6', pattern: 'star'}, episodes: []},
+    {id: 'almoravid', name: 'Almoravid dynasty', start: 1054, end: 1147, years: '1054–1147', regions: ['egypt-maghreb', 'andalus'], blurb: '', episodes: []},
+    {id: 'almohad', name: 'Almohad Caliphate', start: 1130, end: 1269, years: '1130–1269', regions: ['egypt-maghreb', 'andalus'], blurb: '', episodes: []},
+    {id: 'ghurid', name: 'Ghurid dynasty', start: 1148, end: 1215, years: 'mid-12th–early 13th century', regions: ['central-asia', 'south-asia'], blurb: '', episodes: []},
+    {id: 'ayyubid', name: 'Ayyubid Sultanate', start: 1171, end: 1260, years: 'late 12th–early 13th century', regions: ['egypt-maghreb', 'arabia-levant'], blurb: '', palette: {tile: '#c99a45', ink: '#2b1d0e', accent: '#7a5520', strong: '#7a5520', onStrong: '#fbf3e4', pattern: 'diamond'}, episodes: []},
+    {id: 'delhi', name: 'Delhi Sultanate', start: 1206, end: 1526, years: '13th–16th century', regions: ['south-asia'], blurb: '', episodes: []},
+    {id: 'nasrid', name: 'Nasrid Granada', start: 1238, end: 1492, years: '1238–1492', regions: ['andalus'], blurb: '', episodes: []},
+    {id: 'mali', name: 'Mali Empire', start: 1235, end: 1600, years: 'c. 1235–16th century', regions: ['west-africa'], blurb: '', episodes: []},
     {id: 'mamluk', name: 'Mamluk Sultanate', start: 1250, end: 1517, years: '1250–1517', regions: ['egypt-maghreb', 'arabia-levant'], blurb: '', palette: {tile: '#3a3f4a', ink: '#f1e7d2', accent: '#d0b07a', strong: '#3a3f4a', onStrong: '#f1e7d2', pattern: 'ring'}, episodes: []},
     {id: 'ilkhanate', name: 'Ilkhanate', start: 1256, end: 1335, years: '1256–1335', regions: ['iraq-iran', 'anatolia-balkans'], blurb: '', episodes: []},
     {id: 'ottoman', name: 'Ottoman Empire', start: 1300, end: 1922, years: 'c. 1300–1922', regions: ['anatolia-balkans', 'arabia-levant', 'egypt-maghreb', 'iraq-iran'], blurb: '', palette: {tile: '#1f4f8f', ink: '#f5efe3', accent: '#e0665a', strong: '#1f4f8f', onStrong: '#f5efe3', pattern: 'star'}, episodes: []},
-    {id: 'timurid', name: 'Timurid Empire', start: 1370, end: 1507, years: '1370–1507', regions: ['central-asia', 'iraq-iran'], blurb: '', episodes: []},
-    {id: 'songhay', name: 'Songhay Empire', start: 1464, end: 1591, years: 'c. 1464–1591', regions: ['west-africa'], blurb: '', episodes: []},
+    {id: 'timurid', name: 'Timurid Empire', start: 1370, end: 1507, years: '15th–16th century', regions: ['central-asia', 'iraq-iran'], blurb: '', episodes: []},
+    {id: 'songhay', name: 'Songhay Empire', start: 1464, end: 1591, years: '15th–16th century', regions: ['west-africa'], blurb: '', episodes: []},
     {id: 'safavid', name: 'Safavid Empire', start: 1501, end: 1736, years: '1501–1736', regions: ['iraq-iran'], blurb: '', episodes: []},
     {id: 'mughal', name: 'Mughal Empire', start: 1526, end: 1857, years: '1526–1857', regions: ['south-asia'], blurb: '', episodes: []},
-    {id: 'qajar', name: 'Qajar Iran', start: 1789, end: 1925, years: '1789–1925', regions: ['iraq-iran'], blurb: '', episodes: []},
-    {id: 'muhammad-ali', name: 'Egypt under Muhammad Ali’s dynasty', start: 1805, end: 1924, years: 'from 1805', regions: ['egypt-maghreb'], blurb: '', episodes: []},
+    {id: 'qajar', name: 'Qajar Iran', start: 1794, end: 1925, years: '1794–1925', regions: ['iraq-iran'], blurb: '', episodes: []},
+    {id: 'muhammad-ali', name: 'Egypt under Muhammad Ali’s dynasty', start: 1805, end: 1953, years: '1805–1953', regions: ['egypt-maghreb'], blurb: '', episodes: []},
   ],
 };
 
